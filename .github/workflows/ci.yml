@@ -1,5 +1,4 @@
 name: Payment Ledger CI
-
 on:
   push:
     branches:
@@ -7,15 +6,11 @@ on:
   pull_request:
     branches:
       - main
-
 jobs:
   ledger-ci-gate:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
-
       - name: Register CI gate
         run: echo "CI gate registered!"
-
